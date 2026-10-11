@@ -8,7 +8,7 @@
 }
 
 .homepage-container {
-	padding-top: 25px;
+	padding-top: 130px;
 }
 
 .homepage-first-area {
@@ -104,6 +104,7 @@
 		align-items: flex-start;
 		width: 100%;
 		order: 2;
+		gap: 4;
 	}
 
 	.homepage-title {
@@ -114,7 +115,6 @@
 
 	.homepage-subtitle {
 		width: 100% !important;
-		margin-top: 10px;
 		order: 3;
 	}
 

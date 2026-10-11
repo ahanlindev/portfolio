@@ -4,7 +4,9 @@
 	--secondary-color: #65656d;
 	--tertiary-color: #acacb4;
 	--quaternary-color: #e4e4e7;
-	--link-color: #14b8a6;
+	--link-color: rgb(111 122 255);
+	--background-color: rgb(231, 243, 255);
+	--background-color-alt: rgb(194, 202, 255);
 	/* ---------------------- */
 
 	/* ------- fonts ------- */

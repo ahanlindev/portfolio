@@ -18,7 +18,7 @@
 }
 
 .page-content {
-	background-color: white;
+	background-color: rgb(231, 243, 255);
 	position: relative;
 }
 
@@ -29,8 +29,7 @@
 	top: 0;
 	bottom: 0;
 	width: calc((100% - 1200px) / 2);
-	background-color: #fafafa;
-	border: 1px solid #f4f4f5;
+	background-color: var(--background-color-alt);
 }
 
 .page-content:before {
@@ -75,6 +74,10 @@
 	left: 0;
 	right: 0;
 	border-top: 2px solid var(--tertiary-color);
+}
+
+.link {
+	color: var(--link-color)
 }
 
 @media (max-width: 1270px) {
