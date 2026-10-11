@@ -55,7 +55,7 @@ const Homepage = () => {
 										systems and development tools. I work primarily in Unity, with experience building tools in both Unreal 5 and Godot.
 									</p>
 									<p>
-										I have been making games since 2019, and I founded <a className="link" href="https://dragonfractalgames.com">Dragon Fractal Games<FontAwesomeIcon size="2xs" icon={faExternalLink} /></a> in 2025.
+										I have been making games since 2019, and I founded <a className="ext-link" href="https://dragonfractalgames.com">Dragon Fractal Games<FontAwesomeIcon size="2xs" icon={faExternalLink} /></a> in 2025.
 									</p>
 								</div>
 							</div>

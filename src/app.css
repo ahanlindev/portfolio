@@ -84,8 +84,11 @@
 	border-top: 2px solid var(--tertiary-color);
 }
 
-.link {
+a {
 	color: var(--link-color);
+}
+
+.ext-link {
 	white-space: nowrap;
 }
 
