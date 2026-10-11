@@ -5,6 +5,55 @@ import Card from "../common/card";
 
 import "./styles/works.css";
 
+
+const workItems = [
+	{
+		name: "Visa",
+		title: "Software Engineer",
+		start: "2025",
+		end: "Present",
+		logopath: "./work-logos/visa.png",
+	},
+	{
+		name: "Dragon Fractal Games",
+		title: "Founder, Lead Engineer",
+		start: "2025",
+		end: "Present",
+		logopath: "./work-logos/dfg.png",
+	},
+	{
+		name: "Merge Conflict Studio",
+		title: "Gameplay Engineer (Contract)",
+		start: "2024",
+		end: "2024",
+		logopath: "./work-logos/mergeconflict.png",
+	},
+	{
+		name: "Virtuix",
+		title: "Software Engineer",
+		start: "2023",
+		end: "2024",
+		logopath: "./work-logos/virtuix.jpg",
+	},
+]
+
+function WorkItem({name, logopath, title, start, end}) {
+	return (
+		<div className="work">
+			<img
+				src={logopath}
+				alt={name}
+				className="work-image"
+			/>
+			<div className="work-title">{name}</div>
+			<div className="work-subtitle">
+				{title}
+			</div>
+			<div className="work-duration">{start} - {end}</div>
+		</div>
+	)
+}
+
 const Works = () => {
 	return (
 		<div className="works">
@@ -13,31 +62,10 @@ const Works = () => {
 				title="Work"
 				body={
 					<div className="works-body">
-						<div className="work">
-							<img
-								src="./facebook.png"
-								alt="facebook"
-								className="work-image"
-							/>
-							<div className="work-title">Facebook</div>
-							<div className="work-subtitle">
-								Software Engineer
-							</div>
-							<div className="work-duration">2019 - Present</div>
-						</div>
 
-						<div className="work">
-							<img
-								src="./twitter.png"
-								alt="twitter"
-								className="work-image"
-							/>
-							<div className="work-title">Twitter</div>
-							<div className="work-subtitle">
-								Software Engineer
-							</div>
-							<div className="work-duration">2019 - Present</div>
-						</div>
+						{workItems.map((item, index) => (
+							<WorkItem {...item}/>
+						))}
 					</div>
 				}
 			/>
