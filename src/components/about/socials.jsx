@@ -57,7 +57,7 @@ const Socials = () => {
 
 			<div className="social">
 				<a
-					href={INFO.socials.instagram}
+					href={INFO.socials.itchio}
 					target="_blank"
 					rel="noreferrer"
 				>

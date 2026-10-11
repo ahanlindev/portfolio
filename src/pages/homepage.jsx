@@ -1,16 +1,14 @@
 import React, { useState, useEffect } from "react";
 import { Helmet } from "react-helmet";
 
-import { faMailBulk } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faExternalLink } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-	faTwitter,
+	faItchIo,
 	faGithub,
-	faStackOverflow,
-	faInstagram,
+	faLinkedin,
 } from "@fortawesome/free-brands-svg-icons";
 
-import Logo from "../components/common/logo";
 import Footer from "../components/common/footer";
 import NavBar from "../components/common/navBar";
 import Article from "../components/homepage/article";
@@ -46,20 +44,20 @@ const Homepage = () => {
 						<div className="homepage-first-area">
 							<div className="homepage-first-area-left-side">
 								<div className="title homepage-title">
-									"Hi, I'm Alex"
+									Hi, I'm Alex
 								</div>
-
+								<div className="title2 homepage-title">
+									gameplay and tools engineer
+								</div>
 								<div className="subtitle homepage-subtitle">
 									<p>
 										I am a software engineer in the game industry specializing in maintainable gameplay
-										systems and development tools.
+										systems and development tools. I work primarily in Unity, with experience building tools in both Unreal 5 and Godot.
 									</p>
 									<p>
-										I have been making games since 2019, and I founded <a className="link" href="dragonfractalgames.com">Dragon Fractal Games</a> in 2025. I work primarily in Unity, with experience building tools in both Unreal 5 and Godot.
+										I have been making games since 2019, and I founded <a className="link" href="https://dragonfractalgames.com">Dragon Fractal Games<FontAwesomeIcon size="2xs" icon={faExternalLink} /></a> in 2025.
 									</p>
-									<p>
-										My goal is to make cool things that help people make cool things.
-									</p></div>
+								</div>
 							</div>
 
 							<div className="homepage-first-area-right-side">
@@ -76,55 +74,17 @@ const Homepage = () => {
 						</div>
 
 						<div className="homepage-socials">
-							<a
-								href={INFO.socials.twitter}
-								target="_blank"
-								rel="noreferrer"
-							>
-								<FontAwesomeIcon
-									icon={faTwitter}
-									className="homepage-social-icon"
-								/>
+							<a href={INFO.socials.linkedin} target="_blank" rel="noreferrer">
+								<FontAwesomeIcon icon={faLinkedin} className="homepage-social-icon"/>
 							</a>
-							<a
-								href={INFO.socials.github}
-								target="_blank"
-								rel="noreferrer"
-							>
-								<FontAwesomeIcon
-									icon={faGithub}
-									className="homepage-social-icon"
-								/>
+							<a href={INFO.socials.github} target="_blank" rel="noreferrer">
+								<FontAwesomeIcon icon={faGithub} className="homepage-social-icon"/>
 							</a>
-							<a
-								href={INFO.socials.stackoverflow}
-								target="_blank"
-								rel="noreferrer"
-							>
-								<FontAwesomeIcon
-									icon={faStackOverflow}
-									className="homepage-social-icon"
-								/>
+							<a href={INFO.socials.itchio} target="_blank" rel="noreferrer">
+								<FontAwesomeIcon icon={faItchIo} className="homepage-social-icon"/>
 							</a>
-							<a
-								href={INFO.socials.instagram}
-								target="_blank"
-								rel="noreferrer"
-							>
-								<FontAwesomeIcon
-									icon={faInstagram}
-									className="homepage-social-icon"
-								/>
-							</a>
-							<a
-								href={`mailto:${INFO.main.email}`}
-								target="_blank"
-								rel="noreferrer"
-							>
-								<FontAwesomeIcon
-									icon={faMailBulk}
-									className="homepage-social-icon"
-								/>
+							<a href={`mailto:${INFO.main.email}`} target="_blank" rel="noreferrer">
+								<FontAwesomeIcon icon={faEnvelope} className="homepage-social-icon"/>
 							</a>
 						</div>
 
