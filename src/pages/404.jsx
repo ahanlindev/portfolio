@@ -27,9 +27,6 @@ const Notfound = () => {
 					</div>
 					<div className="notfound-container">
 						<div className="notfound-message">
-							<div className="notfound-title">
-								Oops! <FontAwesomeIcon icon={faFaceSadTear} />
-							</div>
 							<div className="not-found-message">
 								We can't seem to find the page you're looking
 								for.
