@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
 import { Helmet } from "react-helmet";
 
 import { faEnvelope, faExternalLink } from "@fortawesome/free-solid-svg-icons";
@@ -44,14 +44,14 @@ const Homepage = () => {
 						<div className="homepage-first-area">
 							<div className="homepage-first-area-left-side">
 								<div className="title homepage-title">
-									Hi, I'm Alex
+									Alex Hanlin
 								</div>
 								<div className="title2 homepage-title">
-									gameplay and tools engineer
+									Gameplay and tools engineer
 								</div>
 								<div className="subtitle homepage-subtitle">
 									<p>
-										I am a software engineer in the game industry specializing in maintainable gameplay
+										I am a game developer and software engineer specializing in maintainable gameplay
 										systems and development tools. I work primarily in Unity, with experience building tools in both Unreal 5 and Godot.
 									</p>
 									<p>

@@ -72,6 +72,23 @@
 	margin-top: 8px;
 }
 
+.header {
+	padding-top: 10px;
+	color: var(--secondary-color);
+	font-family: var(--secondary-font);
+	font-size: 32px;
+	font-weight: 700;
+	width: 70%;
+}
+
+.body {
+	color: var(--secondary-color);
+	font-size: 16px;
+	line-height: 28px;
+	width: 70%;
+	margin-top: 8px;
+}
+
 .page-footer {
 	position: block;
 }

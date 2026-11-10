@@ -7,21 +7,13 @@ const INFO = {
 	},
 
 	socials: {
-		twitter: "https://twitter.com/",
-		github: "https://github.com/ahanlindev",
-		linkedin: "https://linkedin.com/alex-hanlin",
 		itchio: "https://gluethulhu.itch.io/",
-		stackoverflow: "https://stackoverflow.com/",
-	},
-
-	about: {
-		title: "I’m Alex Hanlin. I make cool things that help you make cool things.",
-		description:
-			"I've worked on a variety of projects over the years and I'm proud of the progress I've made. Many of these projects are open-source and available for others to explore and contribute to. If you're interested in any of the projects I've worked on, please feel free to check out the code and suggest any improvements or enhancements you might have in mind. Collaborating with others is a great way to learn and grow, and I'm always open to new ideas and feedback.",
+		linkedin: "https://linkedin.com/alex-hanlin",
+		github: "https://github.com/ahanlindev",
 	},
 
 	articles: {
-		title: "I'm passionate about pushing the boundaries of what's possible and inspiring the next generation of innovators.",
+		title: "Details about my major projects and roles can be found here.",
 		description:
 			"Chronological collection of my long-form thoughts on programming, leadership, product design, and more.",
 	},
