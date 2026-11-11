@@ -1,21 +1,21 @@
-type ProjectData = {
-    title: string,
-    organization: string,
-    date: string,
-    brief: string,
-    roleBrief: string,
-    description: string | JSX.Element,
-    roleDescription: string | JSX.Element,
-    roleBullets: (string | JSX.Element)[],
-    results: string | JSX.Element,
-    keywords: string[],
-    link: string | null,
-    linkLabel: string | null,
-    embed: JSX.Element,
-}
+// export type ProjectData = {
+//     title: string,
+//     organization: string,
+//     date: string,
+//     brief: string,
+//     roleBrief: string,
+//     description: string | JSX.Element,
+//     roleDescription: string | JSX.Element,
+//     roleBullets: (string | JSX.Element)[],
+//     results: string | JSX.Element,
+//     keywords: string[],
+//     link: string | null,
+//     linkLabel: string | null,
+//     embed: JSX.Element,
+// }
 
 
-export default [
+export const PROJECTS = [
     {
         title: "Draggin",
         organization: "Dragon Fractal Games",

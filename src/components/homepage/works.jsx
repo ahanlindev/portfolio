@@ -35,6 +35,13 @@ const workItems = [
 		end: "2024",
 		logopath: "./work-logos/virtuix.jpg",
 	},
+	{
+		name: "The University of Texas at Austin",
+		title: "Computer Architecture Teaching Assistant",
+		start: "2021",
+		end: "2022",
+		logopath: "./work-logos/utaustin.png",
+	},
 ]
 
 function WorkItem({name, logopath, title, start, end}) {

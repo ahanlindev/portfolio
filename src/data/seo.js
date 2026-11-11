@@ -13,6 +13,10 @@ const SEO = [
 		keywords: ["Unity", "Gameplay", "Tools", "Gameplay Developer", "Gameplay Engineer", "Tools Engineer", "Maintainability", "UI", "UX"],
 	},
 
+	{page: "articles",
+	description: "Details about my work history",
+		keywords: ["Unity", "Gameplay", "Tools", "Gameplay Developer", "Gameplay Engineer", "Tools Engineer", "Maintainability", "Software", "Merge Conflict", "Merge Conflict Studio", "UI", "UX"],
+	},
 	{
 		page: "projects",
 		description:

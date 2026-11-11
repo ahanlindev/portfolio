@@ -71,11 +71,15 @@
 
 .homepage-after-title {
 	display: flex;
+	padding-top: 30px;
+	margin-left: -35px;
+	margin-right: -35px;
 }
 
 .homepage-projects {
+	flex-grow: 1;
 	flex-basis: 300px;
-	padding-top: 40px;
+	/*padding-top: 40px;*/
 }
 
 .homepage-articles {
@@ -86,11 +90,6 @@
 
 .homepage-article {
 	padding-bottom: 5px;
-}
-
-.homepage-works {
-	flex-basis: 600px;
-	padding-top: 30px;
 }
 
 @media (max-width: 1024px) {

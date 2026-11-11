@@ -20,6 +20,7 @@ import SEO from "../data/seo";
 import myArticles from "../data/articles";
 
 import "./styles/homepage.css";
+import Skills from "../components/homepage/skills";
 
 const Homepage = () => {
 
@@ -51,11 +52,15 @@ const Homepage = () => {
 								</div>
 								<div className="subtitle homepage-subtitle">
 									<p>
-										I am a game developer and software engineer specializing in maintainable gameplay
-										systems and development tools. I work primarily in Unity, with experience building tools in both Unreal 5 and Godot.
+										I am a game developer and software engineer specializing in maintainable
+										gameplay
+										systems and development tools. I work primarily in Unity, with experience
+										building tools in both Unreal 5 and Godot.
 									</p>
 									<p>
-										I have been making games since 2019, and I founded <a className="ext-link" href="https://dragonfractalgames.com">Dragon Fractal Games<FontAwesomeIcon size="2xs" icon={faExternalLink} /></a> in 2025.
+										I have been making games since 2019, and I founded <a className="ext-link"
+																							  href="https://dragonfractalgames.com">Dragon
+										Fractal Games<FontAwesomeIcon size="2xs" icon={faExternalLink}/></a> in 2025.
 									</p>
 								</div>
 							</div>
@@ -88,35 +93,23 @@ const Homepage = () => {
 							</a>
 						</div>
 
-						<div className="homepage-projects">
-							<AllProjects />
+						<div className="homepage-after-title">
+							<div className="homepage-works">
+								<Works/>
+							</div>
+							<div>
+								<div className="homepage-works">
+									<Skills/>
+								</div>
+							</div>
 						</div>
 
-						<div className="homepage-after-title">
-							<div className="homepage-articles">
-								{myArticles.map((article, index) => (
-									<div
-										className="homepage-article"
-										key={(index + 1).toString()}
-									>
-										<Article
-											key={(index + 1).toString()}
-											date={article().date}
-											title={article().title}
-											description={article().description}
-											link={"/article/" + (index + 1)}
-										/>
-									</div>
-								))}
-							</div>
-
-							<div className="homepage-works">
-								<Works />
-							</div>
+						<div className="homepage-projects">
+							<AllProjects/>
 						</div>
 
 						<div className="page-footer">
-							<Footer />
+							<Footer/>
 						</div>
 					</div>
 				</div>
