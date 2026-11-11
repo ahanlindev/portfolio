@@ -1,0 +1,93 @@
+@import "../../../data/styles.css";
+
+.project-brief {
+	mix-blend-mode: normal;
+	border-radius: 20px;
+	opacity: 0.8;
+	height: 100%;
+}
+
+.project-brief a {
+	text-decoration: none;
+}
+
+.project-brief:hover {
+	background: #fafafa;
+	opacity: 1;
+	transition: background-color 0.3s ease-in-out;
+}
+
+.project-brief:hover .project-brief-link {
+	color: var(--link-color);
+	transition: color 0.3s ease-in-out;
+}
+
+.project-brief-container {
+	padding: 30px;
+}
+
+.project-brief-header {
+	display: flex;
+}
+
+.project-brief-title {
+	font-family: var(--secondary-font);
+	color: var(--primary-color);
+	font-size: 16px;
+	font-weight: 700;
+}
+
+.project-brief-date {
+	font-family: var(--secondary-font);
+	color: var(--primary-color);
+	font-size: 16px;
+	font-weight: 700;
+	margin-left: auto;
+}
+
+.project-brief-body {
+	display: flex;
+	column-gap: 10px;
+	flex-direction: row;
+}
+
+.project-brief-brief {
+	color: var(--secondary-color);
+}
+
+.project-brief-role-brief {
+	color: var(--secondary-color);
+}
+
+.project-brief-organization {
+	color: var(--secondary-color);
+}
+
+.project-brief-link {
+	display: flex;
+	align-items: center;
+	color: var(--secondary-color);
+	font-size: 16px;
+	padding-top: 20px;
+}
+
+.project-brief-link-icon {
+	padding-left: 5px;
+	font-size: 16px;
+}
+
+.project-brief-link-text {
+	padding-left: 20px;
+	font-weight: 700;
+}
+
+.project-brief-container iframe, img {
+	width: 280px;
+	height: 156px;
+}
+
+@media (max-width: 600px) {
+	.project {
+		height: 300px;
+	}
+}

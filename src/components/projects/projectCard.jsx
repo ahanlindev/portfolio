@@ -8,7 +8,7 @@ const ProjectCard = (props) => {
         <React.Fragment>
             <div className="projectCard">
                 <div className="title2 project-title">{title}</div>
-                <div className="project-description">{description}</div>
+                <div className="project-brief">{description}</div>
             </div>
         </React.Fragment>
     )

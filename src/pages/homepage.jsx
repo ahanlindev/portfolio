@@ -21,6 +21,7 @@ import myArticles from "../data/articles";
 
 import "./styles/homepage.css";
 import Skills from "../components/homepage/skills";
+import ProjectCard from "../components/projects/projectCard";
 
 const Homepage = () => {
 
@@ -105,6 +106,7 @@ const Homepage = () => {
 						</div>
 
 						<div className="homepage-projects">
+							<ProjectCard title={"Card"} description={"CardCard Card"}/>
 							<AllProjects/>
 						</div>
 

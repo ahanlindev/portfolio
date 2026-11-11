@@ -1,3 +1,5 @@
+import {faItchIo, faSteam} from "@fortawesome/free-brands-svg-icons";
+
 // export type ProjectData = {
 //     title: string,
 //     organization: string,
@@ -11,16 +13,15 @@
 //     keywords: string[],
 //     link: string | null,
 //     linkLabel: string | null,
+//     linkIcon: IconDefinition | null,
 //     embed: JSX.Element,
 // }
-
-
 export const PROJECTS = [
     {
         title: "Draggin",
         organization: "Dragon Fractal Games",
         date: "2025",
-        brief: "Click-n-drag Roguelite where you drag boxes to capture dragons",
+        brief: "Click-n-drag roguelite. Drag boxes to capture dragons!",
         roleBrief: "Architected all gameplay systems, built developer tools, and integrated platform features",
         description: "Draggin is a roguelite that centers around a simple core mechanic and builds a strong loop around it. The player clicks and drags a magic selection box across the screen to defeat waves of enemies.",
         roleDescription: "I was the systems architect and lead engineer for Draggin. Some of my accomplishments have been:",
@@ -30,11 +31,12 @@ export const PROJECTS = [
             "Created a decoupled platform integration framework to enable seamless porting between multiple platforms and storefronts"
         ],
         results: "Draggin currently maintains a \"Very Positive\" user rating on Steam, with reviews praising the game's visual appeal, unique mechanics, and addictive gameplay.",
-        link:"https://store.steampowered.com/app/3475110/Draggin/",
-        linkLabel:"Steam page",
+        link: "https://store.steampowered.com/app/3475110/Draggin/",
+        linkLabel: "Steam page",
+        linkIcon: faSteam,
         keywords: ["Roguelike", "Indie Game", "Indie Studio", "Dragon", "Dragon Fractal", "Dragon Fractal Games", "PC Game"],
-        embed: <iframe width="560" height="315" src="https://www.youtube.com/embed/kTU3hfiExk4?si=aQmVmclXsozqeHsH"
-                       title="YouTube video player" frameBorder="0"
+        embed: <iframe src="https://www.youtube.com/embed/kTU3hfiExk4?si=aQmVmclXsozqeHsH"
+                       title="YouTube video player"
                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                        referrerPolicy="strict-origin-when-cross-origin"
                        allowFullScreen></iframe>
@@ -43,7 +45,7 @@ export const PROJECTS = [
         title: "Bubble Punks",
         organization: "Merge Conflict Studio",
         date: "2024",
-        brief: "Momentum-based 3D platformer",
+        brief: "Momentum-based 3D action platformer inspired by Jet Set Radio and Splatoon.",
         roleBrief: "Architected and implemented major gameplay systems",
         description: "Bubble Punks is the working title for an exciting momentum-based 3D action platformer created by Merge Conflict Studio that centers around using bubbles to bounce through levels and capture enemies. Currently still in development, the game is not yet publicly available.",
         roleDescription: "As a technical contractor for the project, I worked alongside a small team of engineers to architect and implement major gameplay systems. My accomplishments were:",
@@ -53,8 +55,9 @@ export const PROJECTS = [
             "Iterated upon systems as needs evolved to increase effectiveness and ease of use for the studio's designers and artists"
         ],
         results: "The studio showcased a vertical slice of the game at GDC Play 2024, where it was praised for its fluid movement, engaging combat, and unique mechanics. Further development on the project is in progress.",
-        link:null,
-        linkLabel:null,
+        link: null,
+        linkLabel: null,
+        linkIcon: null,
         keywords: ["Platformer", "Merge Conflict", "Merge Conflict Studio", "Engineering", "Gameplay", "Game Architecture"],
         embed: <img src="./project-images/bubblepunks.png" alt="Bubble Punks splash screen"/>
     },
@@ -62,7 +65,7 @@ export const PROJECTS = [
         title: "Omni One SDK",
         organization: "Virtuix",
         date: "2023-2024",
-        brief: "Omni One is a 360° VR treadmill platform, allowing users to convert physical movement into ingame action",
+        brief: "360° VR treadmill platform, allowing users to convert physical movement into ingame action.",
         roleBrief: "Built Unity and Unreal SDK plugins to allow porting games to the platform",
         description: "Omni One is a VR platform that includes a 360 degree treadmill harness. The Omni One SDK is the set of plugins that game developers use to port their Unity or Unreal projects onto the platform.",
         roleDescription: "When I was a software engineer at Virtuix, I was responsible for implementing the SDK plugins for Omni One alongside my team of two fellow developers. My accomplishments on this project were:",
@@ -72,8 +75,9 @@ export const PROJECTS = [
             "Built and maintained a publicly-accessible documentation website using Docusaurus and Doxygen"
         ],
         results: "When the SDK was released to the public, we recieved positive feedback that noted the intuitiveness of implementation and thorough documentation",
-        link:null,
-        linkLabel:null,
+        link: null,
+        linkLabel: null,
+        linkIcon: null,
         keywords: ["Virtuix", "VR", "Porting", "SDK", "Documentation", "Tools engineering"],
         embed: <></>
     },
@@ -92,10 +96,11 @@ export const PROJECTS = [
 
         ],
         results: "We released Puncherman! on Steam and garnered positive reviews which cited fun gameplay and charming tone.",
-        link:"https://store.steampowered.com/app/2364050/PUNCHERMAN_First_Day/",
-        linkLabel:"Steam page",
+        link: "https://store.steampowered.com/app/2364050/PUNCHERMAN_First_Day/",
+        linkLabel: "Steam page",
+        linkIcon: faSteam,
         keywords: ["Comedy", "Physics Game", "Punch", "Punching", "Exploration"],
-        embed: <iframe width="560" height="315" src="https://www.youtube.com/embed/cV7QRhozLWw?si=CtOHn-eb4gUTG_-w"
+        embed: <iframe src="https://www.youtube.com/embed/cV7QRhozLWw?si=CtOHn-eb4gUTG_-w"
                        title="YouTube video player" frameBorder="0"
                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                        referrerPolicy="strict-origin-when-cross-origin"
@@ -117,6 +122,7 @@ export const PROJECTS = [
         ],
         results: "When the project was complete, we uploaded Windows and Android versions to Itch.io and displayed it at a student games showcase. The game received positive feedback on its story, puzzle design, and smooth game feel.",
         linkLabel: "Itch.io page",
+        linkIcon: faItchIo,
         link: "https://gluethulhu.itch.io/heartstrung",
         keywords: ["Platformer", "Student Game", "Capstone", "UT Austin", "University of Texas"],
         embed: <iframe width="560" height="315" src="https://www.youtube.com/embed/7V30tVNeGaI?si=RxDxHiZ6VRBKRjdi"

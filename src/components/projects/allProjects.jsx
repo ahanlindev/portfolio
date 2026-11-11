@@ -1,8 +1,8 @@
 import React from "react";
 
-import ProjectBrief from "./project";
+import ProjectBrief from "./projectBrief";
 
-import INFO from "../../data/user";
+import {PROJECTS} from "../../data/projects";
 
 import "./styles/allProjects.css";
 import Card from "../common/card";
@@ -16,15 +16,9 @@ const AllProjects = () => {
 				title="Projects"
 				body={
 					<div className="projects-body">
-						{INFO.projects.map((project, index) => (
+						{PROJECTS.map((project, index) => (
 							<div className="all-projects-project" key={index}>
-								<ProjectBrief
-									logo={project.logo}
-									title={project.title}
-									description={project.description}
-									linkText={project.linkText}
-									link={project.link}
-								/>
+								<ProjectBrief {...project}/>
 							</div>
 						))}
 					</div>
