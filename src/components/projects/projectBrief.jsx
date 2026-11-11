@@ -12,7 +12,8 @@ const ProjectBrief = (props) => {
 		date, 
 		embed,
 		brief, 
-		roleBrief,
+		description,
+		roleBullets,
 		link, 
 		linkLabel, 
 		linkIcon,
@@ -25,24 +26,32 @@ const ProjectBrief = (props) => {
 					<div className="project-brief-container">
 						<div className="project-brief-header">
 							<div className="project-brief-title">{title}</div>
+							
 							<div className="project-brief-date">{date}</div>
 						</div>
-						<div className="project-brief-organization"><i>{organization}</i></div>
+						<div className="project-brief-organization">{organization}</div>
 						<div className="project-brief-body">
-							{embed}
-							<div>
-								<div className="project-brief-brief">{brief}</div>
-								<br/>
-								<div className="project-brief-role-brief">{roleBrief}</div>
-							</div>
-						</div>
-						<div className="project-brief-link">
-							<div className="project-brief-link-icon">
-								<FontAwesomeIcon icon={linkIcon} />
-							</div>
+							<div className="project-brief-media">
+								{embed}
+								<div className="project-brief-link">
+									<div className="project-brief-link-icon">
+										<FontAwesomeIcon icon={linkIcon}/>
+									</div>
 
-							<div className="project-brief-link-text">{linkLabel}</div>
+									<div className="project-brief-link-text">{linkLabel}</div>
+								</div>
+							</div>
+							<div className="project-brief-textbox">
+								<div className="project-brief-heading">{brief}</div>
+								<div className="project-brief-description">{description}</div>
+
+								<div className="project-brief-heading">My Role:</div>
+								<ul>
+									{roleBullets.map(role => (<li className="project-brief-description" key={role}>{role}</li>))}
+								</ul>
+							</div>
 						</div>
+						
 					</div>
 				</Link>
 			</div>

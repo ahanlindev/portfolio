@@ -23,7 +23,7 @@ export const PROJECTS = [
         date: "2025",
         brief: "Click-n-drag roguelite. Drag boxes to capture dragons!",
         roleBrief: "Architected all gameplay systems, built developer tools, and integrated platform features",
-        description: "Draggin is a roguelite that centers around a simple core mechanic and builds a strong loop around it. The player clicks and drags a magic selection box across the screen to defeat waves of enemies.",
+        description: "Draggin centers around a simple core mechanic and builds a strong loop around it. The player clicks and drags a magic selection box across the screen to defeat waves of enemies.",
         roleDescription: "I was the systems architect and lead engineer for Draggin. Some of my accomplishments have been:",
         roleBullets: [
             "Designed robust event-driven gameplay systems to allow flexible implementation and quick iteration of new gameplay features.",
@@ -47,7 +47,7 @@ export const PROJECTS = [
         date: "2024",
         brief: "Momentum-based 3D action platformer inspired by Jet Set Radio and Splatoon.",
         roleBrief: "Architected and implemented major gameplay systems",
-        description: "Bubble Punks is the working title for an exciting momentum-based 3D action platformer created by Merge Conflict Studio that centers around using bubbles to bounce through levels and capture enemies. Currently still in development, the game is not yet publicly available.",
+        description: "In Bubble Punks, the player uses bubbles to bounce through levels and capture enemies. Currently still in development, the game is not yet publicly available.",
         roleDescription: "As a technical contractor for the project, I worked alongside a small team of engineers to architect and implement major gameplay systems. My accomplishments were:",
         roleBullets: [
             "Created a configurable and extensible state machine system for the player package in Unity, encompassing both traversal and combat behavior",
