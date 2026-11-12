@@ -106,7 +106,6 @@ const Homepage = () => {
 						</div>
 
 						<div className="homepage-projects">
-							<ProjectCard title={"Card"} description={"CardCard Card"}/>
 							<AllProjects/>
 						</div>
 

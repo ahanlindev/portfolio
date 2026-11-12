@@ -22,7 +22,6 @@ const ProjectBrief = (props) => {
 	return (
 		<React.Fragment>
 			<div className="project-brief">
-				<Link to={link}>
 					<div className="project-brief-container">
 						<div className="project-brief-header">
 							<div className="project-brief-title">{title}</div>
@@ -32,14 +31,17 @@ const ProjectBrief = (props) => {
 						<div className="project-brief-organization">{organization}</div>
 						<div className="project-brief-body">
 							<div className="project-brief-media">
-								{embed}
-								<div className="project-brief-link">
+								<div className="project-brief-embed-container">
+									<div>
+										{embed}
+									</div>
+								</div>
+								<Link to={link} className="project-brief-link">
 									<div className="project-brief-link-icon">
 										<FontAwesomeIcon icon={linkIcon}/>
 									</div>
-
 									<div className="project-brief-link-text">{linkLabel}</div>
-								</div>
+								</Link>
 							</div>
 							<div className="project-brief-textbox">
 								<div className="project-brief-heading">{brief}</div>
@@ -53,7 +55,6 @@ const ProjectBrief = (props) => {
 						</div>
 						
 					</div>
-				</Link>
 			</div>
 		</React.Fragment>
 	);

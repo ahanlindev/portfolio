@@ -42,3 +42,9 @@
 	text-align: right;
 	color: var(--tertiary-color);
 }
+
+/*@media (max-width: 900px) {*/
+/*	.works-body {*/
+/*		justify-items: center;*/
+/*	}*/
+/*}*/

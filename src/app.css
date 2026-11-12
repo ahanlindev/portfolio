@@ -28,7 +28,7 @@
 	position: absolute;
 	top: 0;
 	bottom: 0;
-	width: calc((100% - 1200px) / 2);
+	width: calc((100% - 90%) / 2);
 	background-color: var(--background-color-alt);
 }
 
@@ -43,7 +43,7 @@
 }
 
 .content-wrapper {
-	max-width: 1000px;
+	max-width: 80%;
 	margin: 0 auto;
 }
 
@@ -112,7 +112,7 @@ a {
 @media (max-width: 1270px) {
 	.page-content:before,
 	.page-content:after {
-		width: calc((100% - 90%) / 2);
+			width: calc((100% - 90%) / 2);
 	}
 
 	.content-wrapper {

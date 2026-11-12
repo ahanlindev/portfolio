@@ -22,6 +22,12 @@
 	padding-top: 120px;
 }
 
+.projects-body {
+	gap: 32px;
+	display: flex;
+	flex-direction: column;
+}
+
 @media (max-width: 600px) {
 	.projects-container {
 		padding-top: 60px;

@@ -72,8 +72,6 @@
 .homepage-after-title {
 	display: flex;
 	padding-top: 30px;
-	margin-left: -35px;
-	margin-right: -35px;
 }
 
 .homepage-projects {
@@ -120,17 +118,15 @@
 	.homepage-first-area-right-side {
 		width: 100%;
 		order: 1;
+		justify-content: center;
 	}
 
 	.homepage-image-container {
 		padding-top: 50px;
 		padding-bottom: 50px;
 		margin-left: 10px;
+		justify-content: center;
 		order: 1;
-	}
-
-	.homepage-after-title {
-		flex-direction: column;
 	}
 
 	.homepage-projects {
@@ -143,7 +139,11 @@
 
 	.homepage-works {
 		flex-basis: auto;
-		margin-left: -25px;
-		margin-right: -25px;
+	}
+}
+
+@media (max-width: 900px) {
+	.homepage-after-title {
+		flex-direction: column;
 	}
 }

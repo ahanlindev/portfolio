@@ -1,4 +1,5 @@
 import {faItchIo, faSteam} from "@fortawesome/free-brands-svg-icons";
+import {faExternalLink, faLink} from "@fortawesome/free-solid-svg-icons";
 
 // export type ProjectData = {
 //     title: string,
@@ -55,9 +56,9 @@ export const PROJECTS = [
             "Iterated upon systems as needs evolved to increase effectiveness and ease of use for the studio's designers and artists"
         ],
         results: "The studio showcased a vertical slice of the game at GDC Play 2024, where it was praised for its fluid movement, engaging combat, and unique mechanics. Further development on the project is in progress.",
-        link: null,
-        linkLabel: null,
-        linkIcon: null,
+        link: "https://mergeconflictstudio.com",
+        linkLabel: "Merge Conflict Studio website",
+        linkIcon: faExternalLink,
         keywords: ["Platformer", "Merge Conflict", "Merge Conflict Studio", "Engineering", "Gameplay", "Game Architecture"],
         embed: <img src="./project-images/bubblepunks.png" alt="Bubble Punks splash screen"/>
     },
@@ -75,11 +76,11 @@ export const PROJECTS = [
             "Built and maintained a publicly-accessible documentation website using Docusaurus and Doxygen"
         ],
         results: "When the SDK was released to the public, we recieved positive feedback that noted the intuitiveness of implementation and thorough documentation",
-        link: null,
-        linkLabel: null,
-        linkIcon: null,
+        link: "https://virtuix.com/omni-one",
+        linkLabel: "Virtuix website",
+        linkIcon: faExternalLink,
         keywords: ["Virtuix", "VR", "Porting", "SDK", "Documentation", "Tools engineering"],
-        embed: <></>
+        embed: <img src="./project-images/omni-one.jpg" alt="Omni One demo photo"/>
     },
     {
         title: "Puncherman!",
