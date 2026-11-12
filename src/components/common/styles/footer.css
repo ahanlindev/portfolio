@@ -20,8 +20,9 @@
 .footer-nav-link-list {
 	display: flex;
 	list-style: none;
-	justify-content: space-between;
+	justify-content: start;
 	align-items: center;
+	gap: 20px;
 }
 
 .footer-nav-link-item {

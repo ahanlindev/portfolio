@@ -17,7 +17,6 @@
 }
 
 .nav-background {
-	width: 380px;
 	height: 40px;
 	padding-left: 0%;
 	padding-right: 0%;
@@ -34,6 +33,7 @@
 	margin-left: -16px;
 	margin-right: 20px;
 	margin-top: 11px;
+	gap: 16px;
 }
 
 .nav-item {
@@ -53,22 +53,4 @@
 .nav-item a:hover {
 	color: var(--link-color);
 	transition: color 0.3s ease-in-out;
-}
-
-@media (max-width: 600px) {
-	.navbar {
-		margin-left: 25%;
-		margin-right: 25%;
-		width: 80%;
-		font-size: 80%;
-	}
-
-	.nav-background {
-		width: 80%;
-		height: 40px;
-	}
-
-	.nav-item {
-		font-weight: bold;
-	}
 }
