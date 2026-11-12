@@ -52,9 +52,13 @@ function WorkItem({name, logopath, title, start, end}) {
 				alt={name}
 				className="work-image"
 			/>
-			<div className="work-title">{name}</div>
-			<div className="work-subtitle">
-				{title}
+			<div className="work-body">
+				<div className="work-middle-column">
+					<div className="work-title">{name}</div>
+					<div className="work-subtitle">
+						{title}
+					</div>
+				</div>
 			</div>
 			<div className="work-duration">{start} - {end}</div>
 		</div>
