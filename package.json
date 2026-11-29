@@ -1,5 +1,6 @@
 {
 	"name": "ahanlin-portfolio",
+	"homepage": "https://ahanlindev.github.io/portfolio",
 	"version": "1.0.0",
 	"description": "Personal portfolio built using Reactfolio template",
 	"author": {
@@ -27,6 +28,8 @@
 		"web-vitals": "^2.1.4"
 	},
 	"scripts": {
+		"pre-deploy": "npm run build",
+		"deploy": "gh-pages -d build",
 		"start": "react-scripts start",
 		"build": "react-scripts build",
 		"test": "react-scripts test",
@@ -53,5 +56,8 @@
 	"prettier": {
 		"useTabs": true,
 		"tabWidth": 4
+	},
+	"devDependencies": {
+		"gh-pages": "^6.3.0"
 	}
 }
