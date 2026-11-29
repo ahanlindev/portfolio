@@ -11,17 +11,14 @@ import {
 
 import Footer from "../components/common/footer";
 import NavBar from "../components/common/navBar";
-import Article from "../components/homepage/article";
 import Works from "../components/homepage/works";
 import AllProjects from "../components/projects/allProjects";
 
 import INFO from "../data/user";
 import SEO from "../data/seo";
-import myArticles from "../data/articles";
 
 import "./styles/homepage.css";
 import Skills from "../components/homepage/skills";
-import ProjectCard from "../components/projects/projectCard";
 
 const Homepage = () => {
 

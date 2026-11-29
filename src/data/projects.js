@@ -1,5 +1,5 @@
 import {faItchIo, faSteam} from "@fortawesome/free-brands-svg-icons";
-import {faExternalLink, faLink} from "@fortawesome/free-solid-svg-icons";
+import {faExternalLink} from "@fortawesome/free-solid-svg-icons";
 
 // export type ProjectData = {
 //     title: string,
@@ -80,7 +80,7 @@ export const PROJECTS = [
         linkLabel: "Virtuix website",
         linkIcon: faExternalLink,
         keywords: ["Virtuix", "VR", "Porting", "SDK", "Documentation", "Tools engineering"],
-        embed: <img src="./project-images/omni-one.jpg" alt="Omni One demo photo"/>
+        embed: <img src="./project-images/omni-one.jpg" alt="Omni One demo"/>
     },
     {
         title: "Puncherman!",

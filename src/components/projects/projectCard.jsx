@@ -1,5 +1,4 @@
 import React from "react";
-import { PROJECTS } from "../../data/projects";
 import "./styles/projectCard.css"
 
 const ProjectCard = (props) => {
