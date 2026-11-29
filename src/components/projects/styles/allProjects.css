@@ -7,6 +7,12 @@
 	padding-bottom: 30px;
 }
 
+.projects-body {
+	display: flex;
+	flex-direction: column;
+	row-gap: 30px;
+}
+
 .all-projects-project {
 	box-sizing: border-box;
 	padding: 0px;

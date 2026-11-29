@@ -72,6 +72,7 @@
 .homepage-after-title {
 	display: flex;
 	padding-top: 30px;
+	gap: 30px;
 }
 
 .homepage-projects {
@@ -145,5 +146,6 @@
 @media (max-width: 900px) {
 	.homepage-after-title {
 		flex-direction: column;
+		gap: 0;
 	}
 }
