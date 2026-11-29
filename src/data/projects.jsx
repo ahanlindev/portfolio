@@ -60,7 +60,7 @@ export const PROJECTS = [
         linkLabel: "Merge Conflict Studio website",
         linkIcon: faExternalLink,
         keywords: ["Platformer", "Merge Conflict", "Merge Conflict Studio", "Engineering", "Gameplay", "Game Architecture"],
-        embed: <img src="./project-images/bubblepunks.png" alt="Bubble Punks splash screen"/>
+        embed: <img src={`${import.meta.env.BASE_URL}/project-images/bubblepunks.png`} alt="Bubble Punks splash screen"/>
     },
     {
         title: "Omni One SDK",
@@ -80,7 +80,7 @@ export const PROJECTS = [
         linkLabel: "Virtuix website",
         linkIcon: faExternalLink,
         keywords: ["Virtuix", "VR", "Porting", "SDK", "Documentation", "Tools engineering"],
-        embed: <img src="./project-images/omni-one.jpg" alt="Omni One demo"/>
+        embed: <img src={`${import.meta.env.BASE_URL}/project-images/omni-one.jpg`} alt="Omni One demo"/>
     },
     {
         title: "Puncherman!",

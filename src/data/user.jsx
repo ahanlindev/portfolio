@@ -1,9 +1,10 @@
+
 const INFO = {
 	main: {
 		title: "Alex Hanlin's Portfolio",
 		name: "Alex Hanlin",
 		email: "alexhanlin12@gmail.com",
-		logo: "../logo.png",
+		logo: `${import.meta.env.BASE_URL}/logo.png`,
 	},
 
 	socials: {

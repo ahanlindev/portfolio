@@ -12,35 +12,35 @@ const workItems = [
 		title: "Software Engineer",
 		start: "2025",
 		end: "Present",
-		logopath: "./work-logos/visa.png",
+		logopath: "work-logos/visa.png",
 	},
 	{
 		name: "Dragon Fractal Games",
 		title: "Founder, Lead Engineer",
 		start: "2025",
 		end: "Present",
-		logopath: "./work-logos/dfg.png",
+		logopath: "work-logos/dfg.png",
 	},
 	{
 		name: "Merge Conflict Studio",
 		title: "Gameplay Engineer (Contract)",
 		start: "2024",
 		end: "2024",
-		logopath: "./work-logos/mergeconflict.png",
+		logopath: "work-logos/mergeconflict.png",
 	},
 	{
 		name: "Virtuix",
 		title: "Software Engineer",
 		start: "2023",
 		end: "2024",
-		logopath: "./work-logos/virtuix.jpg",
+		logopath: "work-logos/virtuix.jpg",
 	},
 	{
 		name: "The University of Texas at Austin",
 		title: "Computer Architecture Teaching Assistant",
 		start: "2021",
 		end: "2022",
-		logopath: "./work-logos/utaustin.png",
+		logopath: "work-logos/utaustin.png",
 	},
 ]
 
@@ -48,7 +48,7 @@ function WorkItem({name, logopath, title, start, end}) {
 	return (
 		<div className="work">
 			<img
-				src={logopath}
+				src={`${import.meta.env.BASE_URL}/${logopath}`}
 				alt={name}
 				className="work-image"
 			/>
@@ -72,10 +72,9 @@ const Works = () => {
 				icon={faBriefcase}
 				title="Work"
 				body={
-					<div className="works-body">
-
+					<div className="works-body">	
 						{workItems.map((item, index) => (
-							<WorkItem {...item}/>
+							<WorkItem key={item.name} {...item}/>
 						))}
 					</div>
 				}
