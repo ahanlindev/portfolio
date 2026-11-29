@@ -11,23 +11,25 @@ import Badge from "../common/badge";
 const languages = [
 	"C#",
 	"Java",
-	"React",
 	"C++",
 	"PostgreSQL",
-	"Python"
+	"Python",
 ]
 
 const software = [
 	"Unity",
-	"Godot 4",
+	"React",
+	"Spring Boot",
 	"JetBrains IDEs",
+	"Godot",
 	"GitHub",
-	"UE4",
+	"Unreal Engine",
 ]
 
 const softSkills = [
 	"Education", 
 	"Game Design", 
+	"Rapid Iteration",
 	"System Architecture",
 	"Interdisciplinary Communication", 
 	"UI/UX Principles", 
